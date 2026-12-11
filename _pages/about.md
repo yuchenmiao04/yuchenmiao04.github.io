@@ -16,6 +16,7 @@ I am an undergraduate student in Communication Engineering at **Northeastern Uni
 
 # 🔥 News
 
+- *2026.12*: &nbsp;🏆 Received the [**BYD Scholarship**](https://www.byd.com/cn/detail613), a merit-based award at Northeastern University.
 - *2026.11*: &nbsp;🎉🎉 Our [paper on sparse ptychographic defects](https://ieeexplore.ieee.org/document/11815171/) was accepted for publication in *IEEE Signal Processing Letters* (SPL).
 - *2026.11*: &nbsp;🎉🎉 *UHIFlow*, *IMEX-FND*, and *MOTIF* were presented at [WISE 2026](https://conferences.sigappfr.org/wise2026/) in Venice. I was honored to serve as a **session chair**.
 - *2026.10*: &nbsp;🎉🎉 *MARS-Gov* appeared at [EMNLP 2026](https://2026.emnlp.org/) in Budapest.
